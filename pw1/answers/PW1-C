@@ -1,0 +1,11 @@
+1. How are the ambient, diffuse and specular components affected by shininess?
+The shininess parameter (also called , shininess exponent or Phong exponent, denoted n in the Phong reflection model) only affects the specular component. The ambient and diffuse components of the Phong reflection model do not depend upon the value of the shininess exponent. 
+
+2. If the point and ambient light were red, how do their effects differ?
+Visually, the only difference is whether the light source is directional/local (Point Light) or global/uniform (Ambient Light).
+
+After applying Point Light Body to Pure Red (Step 4.2.) the red color is highly local and directional. Only surfaces fully facing and exposed to the light source acquire the red color. The non-illuminated parts or parts facing away from the light remain dark (or take the color of the faint ambient light), which results in large contrasts and shadows caused by the sharp boundaries of illumination in the direction of the light source.
+Ambient Light to Pure Red (Step 4.3): The red color is uniform and global. Since Ambient Light is non-directional, every surface in the scene is tinted red with the same intensity, regardless of its position, orientation, or whether it is in shadow.
+
+3. What changed visually in the scene when the light source was moved? How is that change connected to the local illumination model?
+When the Point Light was moved from its initial position at (0, 20, 0) (above the scene) to (0, -20, 0) (below the scene), the visible scene became almost completely dark. The objects lost virtually all shading, volume, and color, appearing only as faint silhouettes illuminated by the minimal level of the Ambient Light.

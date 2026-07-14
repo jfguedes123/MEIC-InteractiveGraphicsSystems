@@ -1,0 +1,23 @@
+. Were there any unexpected behaviors with any of the requested changes?
+The main unexpected behavior was related to the penumbra value.
+
+Angle Change (35 
+∘
+ ): This worked as expected. The light cone immediately became much wider, illuminating a larger area of the floor and the table.
+
+Visibility Disabled: This worked as expected. The light completely turned off, and the scene became darker, relying only on the other active lights.
+
+Penumbra (20%, 70%, 100%): This had little to no visual effect on the scene. The change in the softness of the light's edge was not noticeable because the SpotLight was initially created with a decay value of 0. For the penumbra to work properly and create a visible soft edge, the decay (which controls how light intensity drops over distance) must be set to 1 or 2.
+
+2. Did the light helper behave as expected?
+Yes, the SpotLightHelper behaved perfectly as a visual guide.
+
+Angle Change: The wireframe cone of the helper instantly widened to match the 35 
+∘
+  angle, showing the new, larger area that the light was now covering.
+
+Position Change (Y=3): When the light's Position Y was moved up to 3, the entire helper moved up with it.
+
+Target Change (Y=3): When the light's Target Y was moved to 3, the helper did not move its position but rotated its cone upward. This clearly showed that the light was now pointing towards a higher point on the wall or ceiling, confirming its aim.
+
+Disabling Visibility: The helper disappeared when the light was disabled, confirming it is directly linked to the light source's visibility property.
